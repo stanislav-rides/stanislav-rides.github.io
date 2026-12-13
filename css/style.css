@@ -8,7 +8,24 @@
     --border: #374151;
 }
 
+.language-switcher {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0;
+}
 
+.language-switcher img {
+    width: 40px;
+    height: auto;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.language-switcher img:hover {
+    transform: scale(1.1);
+}
 
 body {
     font-family: "Segoe UI", Arial, sans-serif;
@@ -28,7 +45,27 @@ nav {
     border: 0;
 }
 
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
 
+.language-switcher {
+    display: flex;
+    gap: 8px;
+}
+
+.language-switcher a {
+    text-decoration: none;
+    font-size: 26px;
+    transition: transform 0.2s ease;
+}
+
+.language-switcher a:hover {
+    transform: scale(1.2);
+}
 nav a {
     color: var(--text);
 }
