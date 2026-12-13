@@ -52,6 +52,21 @@ nav {
     gap: 30px;
 }
 
+.nav-menu {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+ 
+.nav-menu li {
+    margin: 0;
+    padding: 0;
+}
+
 .language-switcher {
     display: flex;
     gap: 8px;
